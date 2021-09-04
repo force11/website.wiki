@@ -12,5 +12,5 @@ You will find this material in chapters 8⁠–⁠12.
 
 The professor holds office hours every Wednesday, 11:00 a.m.⁠–⁠1:00 p.m.
 
-`How to get en and em dashes on your keyboard use &ndash; or &mdash; in HTML` or setup your writing environment instructions here  [https://zapier.com/blog/em-dash-on-keyboard/](https://zapier.com/blog/em-dash-on-keyboard/). You cn of course copy paste &ndash; or &mdash
+`How to get en and em dashes on your keyboard use &ndash; or &mdash; in HTML` or setup your writing environment instructions here  [https://zapier.com/blog/em-dash-on-keyboard/](https://zapier.com/blog/em-dash-on-keyboard/). You cn of course copy paste &ndash; or &mdash;
 
