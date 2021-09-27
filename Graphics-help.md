@@ -4,6 +4,8 @@ Dimensions 1200 x 675 px
 
 ## Conference
 
+Artwork used for conference heros > 2021
+
 * 2022 - FORCE11 archive
 * 2021 - FORCE11 archive 
 * 2019 - Source and Copyright - https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg CC 2.0
