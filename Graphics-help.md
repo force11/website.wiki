@@ -28,6 +28,12 @@ Artwork used for conference heros > 2021
 </figure>
 </p>
 
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/bf4d8697999096fd0fce50029ccae02620a6bc4b/images/conf-heros/preview/2022.png" alt="default" width="800">
+</figure>
+</p>
+
 * 2021 - 
 <p align="left">
 <figure>
