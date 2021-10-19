@@ -1,5 +1,5 @@
-# Welcome to the FORCE11 digital strategy wiki!
+# Welcome to the FORCE11 website development wiki!
 
-## Data protection log
+## Site review
 
-* Site copy taken from Pantheon and placed on secure servers for testing by Simon Worthington 12 Oct 2020
+[Site review pages](site-review) for migration site Drupal to Wordpress v1.0, October 2021.
