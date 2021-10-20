@@ -14,7 +14,8 @@ Any other questions reach out to @simon or the Web Committee on the #website Sla
 We have done two things to help with any problem solving with the content import:
 
   A. Added an archive link at the bottom of each imported post so that you can review any issues by looking at the old site. After we fully migrate and the old site will have a new address and be passworded off the web or given a Capture diaglog, essentially the objective is to prvent search engines, bits and hackers viewing old site. The archive site address will be automatically updated on the new site.
-  B. Some content could not be imported. In general we know what this content is
+
+  B. Some content could not be imported. In general we know what this content are - [here is a list of nodes](https://github.com/force11/website/issues/107) 
 
 
 ## Site areas for review:
