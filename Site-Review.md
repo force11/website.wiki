@@ -4,6 +4,8 @@ The site has been divided into sections to allow for _chunking_ of the workload.
 
 Each section has a corresponsing set of GitHub issues, please log, or comment on issues there, or drop in on the Slack channel #website.
 
+Please report issues with their related lables - **review** plus site area label, like **post** or **conference**
+
   - GitHub Issues: https://github.com/force11/website/issues
   - Slack #website https://force11.slack.com/archives/C01LW0EK8S1
 
