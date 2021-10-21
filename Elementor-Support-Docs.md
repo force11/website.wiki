@@ -13,5 +13,10 @@ Do we have them?
 
 Objective is to add description to view and see what other customisation is allowed, like adding sections
 
+## Things to document
+
+* Associate a piece of content to a Template as its example default
+* Where to set default styles so that Templates pick them up - is this global, is there a setting for a template?
+
 
 
