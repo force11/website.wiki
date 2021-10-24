@@ -7,7 +7,7 @@ Step-by-step guide
 
 ## Taxonomy page templates
 
-ExampleÖ [elementor-template id="120419"] Blog Series Archive /?elementor_library=blog-series-archive
+Example: [elementor-template id="120419"] Blog Series Archive /?elementor_library=blog-series-archive
 
 Do we have them?
 
@@ -17,6 +17,10 @@ Objective is to add description to view and see what other customisation is allo
 
 * Associate a piece of content to a Template as its example default
 * Where to set default styles so that Templates pick them up - is this global, is there a setting for a template?
+
+## ToC used in Info / About
+
+* Make sticky - Advanced > Sticky > on/off
 
 
 
