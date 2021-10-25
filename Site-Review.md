@@ -28,12 +28,13 @@ We have done two things to help with any problem solving with the content import
   * Posts archive
   * Blog series
 * About Us / Info
-* Header and footer
+* Header 
 
 ### Queued for review
 
 * Events
 * Homepage
+* Footer
 * FSCI home
 * FSCI 2021
 * Conf home
