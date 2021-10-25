@@ -27,13 +27,13 @@ We have done two things to help with any problem solving with the content import
 * Posts - see issues https://github.com/force11/website/issues?q=is%3Aopen+is%3Aissue+label%3Aposts%2Creview
   * Posts archive
   * Blog series
+* About Us / Info
+* Header and footer
 
 ### Queued for review
 
 * Events
-* About Us / Info
 * Homepage
-* Header and footer
 * FSCI home
 * FSCI 2021
 * Conf home
