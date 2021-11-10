@@ -1,5 +1,7 @@
 ## User guide
 
+* CiviCRM User Guide - https://docs.civicrm.org/user/en/latest/
+
 
 ## Tasks
 
