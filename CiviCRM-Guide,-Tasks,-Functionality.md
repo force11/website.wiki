@@ -11,3 +11,7 @@
 
 * Handle user support tickets, pass onto 3rd party ticket & task management - GitLab, OSTicket
 * Group membership management
+
+## Support services
+
+https://civicrm.org/partners-contributors
