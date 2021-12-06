@@ -22,5 +22,9 @@ Objective is to add description to view and see what other customisation is allo
 
 * Make sticky - Advanced > Sticky > on/off
 
+## Post loops
+
+Note: there is an include and exclude - content, querie, source. e.g., FSCI /wp-admin/post.php?post=2084&action=elementor#
+
 
 
