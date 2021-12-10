@@ -1,0 +1,1 @@
+* Post listings - number of posts - /wp-admin/options-reading.php
