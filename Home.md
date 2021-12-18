@@ -3,4 +3,4 @@
 ## [Website-Strategy, UX, and Concepts](Website-Strategy,-UX,-and-Concepts)
 ## Design reviews
 
-* [Design review #1: Conference](Design-Review-Conference-conf-dr1) - dec 21
+* [Design review #1: Conference](Design-Review:-Conference---conf-dr1) - Dec 21
