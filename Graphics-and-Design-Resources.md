@@ -4,11 +4,11 @@ Please direct any graphics question to the website [Slack](https://force11.slack
 
 ## Logo
 
-The logo is a facsimile of the 2020 FORCE11 logo redrawn in [Inkscape](https://inkscape.org) (open source) a vector illustration application. A new font has been used to approximate the original font which is not available. The new font is an open SIL licensed font.
+The logo is a facsimile of the 2020 FORCE11 logo redrawn in [Inkscape](https://inkscape.org) an open-source illustration application. A new font 'Comfortaa Variable Font' has been used to approximate the original font which is not available. The new font is an open SIL licensed font.
 
-As of Dec '21 the font has only be prepared for the web, but Inkscape is print orientated so the process will be simple.
+As of Dec '21 the logo has only be prepared for the web, but Inkscape is print orientated so the process to make EPSs etc., will be simple.
 
-logotype
+### logotype
 
 PNG with tranparent background.
 
@@ -36,7 +36,7 @@ Note: the SVG is scalable, here it is at 100% screen width.
 </figure>
 </p>
 
-logo round
+### logo round
 
 PNG with tranparent background.
 
@@ -54,24 +54,20 @@ SVG with tranparent background.
 </figure>
 </p>
 
-logo stacked
+### logo stacked
 
 
 
-logo font
+## logo font: Comfortaa Variable Font
 
 Comfortaa Variable Font - see all files [here](https://github.com/force11/website/tree/master/fonts).
-=======================
 
 Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name "Comfortaa".
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at:
 http://scripts.sil.org/OFL
 
------------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
------------------------------------------------------------
-
 
 Comfortaa is a variable font with this axis:
 
@@ -93,13 +89,11 @@ If your app fully supports variable fonts, you can now pick intermediate styles 
 
   static/Comfortaa-Bold.ttf
 
-logo colours
-
-8CBFD0 272727
-
-## Fonts
-
 ## Colour Palette
+
+Dark Sky Blue 8abfd0
+
+Eerie Black 272727
 
 <p align="left">
 <figure>
