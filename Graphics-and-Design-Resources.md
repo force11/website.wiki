@@ -8,11 +8,13 @@ The logo is a facsimile of the 2020 FORCE11 logo redrawn in [Inkscape](https://i
 
 As of Dec '21 the logo has only be prepared for the web, but Inkscape is print orientated so the process to make EPSs etc., will be simple.
 
+To make different size PNGs or JPGs output these from Inkscape using the SVG files.
+
+SVGs are supplied with transparent backgrounds and filled white backgrounds, use the white backgrounds for social media etc., as transparent backgrounds are rendered differently by platforms.
+
 ### logotype
 
 PNG with tranparent background.
-
-To make different size PNGs or JPGs output these from Inkscape using the SVG files.
 
 <p align="left">
 <figure>
