@@ -56,9 +56,42 @@ SVG with tranparent background.
 
 logo stacked
 
+
+
 logo font
 
+Comfortaa Variable Font - see all files [here](https://github.com/force11/website/tree/master/fonts).
+=======================
 
+Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name "Comfortaa".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+
+Comfortaa is a variable font with this axis:
+
+  wght
+
+This means all the styles are contained in a single file:
+
+  Comfortaa-VariableFont_wght.ttf
+
+If your app fully supports variable fonts, you can now pick intermediate styles that aren’t available as static fonts. Not all apps support variable fonts, and in those cases you can use the static font files for Comfortaa:
+
+  static/Comfortaa-Light.ttf
+
+  static/Comfortaa-Regular.ttf
+
+  static/Comfortaa-Medium.ttf
+
+  static/Comfortaa-SemiBold.ttf
+
+  static/Comfortaa-Bold.ttf
 
 logo colours
 
