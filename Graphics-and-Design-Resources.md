@@ -1,10 +1,42 @@
-## Featured image
+# Editing Graphics Resources
 
-Dimensions 1200 x 675 px
+Please direct any graphics question to the website Slack channel or raise an issue in the repo Design project. https://github.com/force11/website/projects/3 or raise an issue here with the label #design
+
+## Logo
+
+The logo is a facsimile of the 2020 FORCE11 logo redrawn in [Inkscape](https://inkscape.org) (open source) a vector illustration application. A new font has been used to approximate the original font which is not available. The new font is an open SIL licensed font.
+
+As of Dec '21 the font has only be prepared for the web, but Inkscape is print orientated so the process will be simple.
+
+logotype
+
+
+
+logo round
+
+logo stacked
+
+logo font
+
+logo colours
+
+
+## Fonts
+
+## Colour Palette
+
+## Text styles
+
 
 ## Conference
 
-Artwork used for conference heros > 2021
+### Featured image
+
+Artwork used for conference heros > 2021 e.g., URLs /force2021/ etc
+
+Dimensions 1200 x 675 px
+
+All pics https://github.com/force11/website/tree/master/images/conf-heros
 
 * 2022 - FORCE11 archive
 * 2021 - FORCE11 archive 
