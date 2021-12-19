@@ -20,6 +20,7 @@ logo font
 
 logo colours
 
+8CBFD0-272727
 
 ## Fonts
 
