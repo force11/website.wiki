@@ -22,7 +22,7 @@ To make different size PNGs or JPGs output these from Inkscape using the SVG fil
 
 SVG with tranparent background.
 
-Note: the SVG is scalable, here it is at 100% screen width.
+Note: the SVG is scalable, here it is at 400px and 100% screen width.
 
 <p align="left">
 <figure>
