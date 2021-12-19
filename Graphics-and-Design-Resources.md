@@ -1,6 +1,6 @@
 # Editing Graphics Resources
 
-Please direct any graphics question to the website Slack channel or raise an issue in the repo Design project. https://github.com/force11/website/projects/3 or raise an issue here with the label #design
+Please direct any graphics question to the website [Slack](https://force11.slack.com/archives/C01LW0EK8S1) channel or raise an issue in the repo [Design](https://github.com/force11/website/projects/3) project or raise an issue [here](https://github.com/force11/website/issues) with the label #design
 
 ## Logo
 
@@ -10,21 +10,89 @@ As of Dec '21 the font has only be prepared for the web, but Inkscape is print o
 
 logotype
 
+PNG with tranparent background.
 
+To make different size PNGs or JPGs output these from Inkscape using the SVG files.
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.png" alt="default" width="400">
+</figure>
+</p>
+
+SVG with tranparent background.
+
+Note: the SVG is scalable, here it is at 100% screen width.
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="400">
+</figure>
+</p>
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="100%">
+</figure>
+</p>
 
 logo round
+
+PNG with tranparent background.
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logo-round.png" alt="default" width="200">
+</figure>
+</p>
+
+SVG with tranparent background.
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logo-round.svg" alt="default" width="200">
+</figure>
+</p>
 
 logo stacked
 
 logo font
 
+
+
 logo colours
 
-8CBFD0-272727
+8CBFD0 272727
 
 ## Fonts
 
 ## Colour Palette
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/a9eecca6202f20d92b428643d574b08340644fbd/images/force11-logo/force11%20logo%20colour.png" alt="default" width="800">
+</figure>
+</p>
+
+<p align="left">
+<figure>
+  <img src="https://github.com/force11/website/blob/a9eecca6202f20d92b428643d574b08340644fbd/images/force11-logo/force11-logo-palette.svg" width="800">
+</figure>
+</p>
+
+`/* CSV */`
+`8abfd0,272727`
+
+`/* Array */`
+`["8abfd0","272727"]`
+
+`/* Object */`
+`{"Dark Sky Blue":"8abfd0","Eerie Black":"272727"}`
+
+`/* Extended Array */`
+`[{"name":"Dark Sky Blue","hex":"8abfd0","rgb":[138,191,208],"cmyk":[34,8,0,18],"hsb":[195,34,82],"hsl":[195,43,68],"lab":[74,-13,-14]},{"name":"Eerie Black","hex":"272727","rgb":[39,39,39],"cmyk":[0,0,0,85],"hsb":[0,0,15],"hsl":[0,0,15],"lab":[16,0,0]}]`
+
+Download the palette [code](https://raw.githubusercontent.com/force11/website/master/images/force11-logo/palette.txt) or view on [Coolors.co](https://coolors.co/8abfd0-272727).
 
 ## Text styles
 
