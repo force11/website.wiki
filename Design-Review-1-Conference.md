@@ -15,7 +15,7 @@ Conference: Web project plan TBC
 * Dev site: https://staging2.simonw59.sg-host.com/ off-web credentials, un: f11 pw: Y83dGP&xJAyy
 * GitHub Issue: #conference #conf-dr1 https://github.com/force11/website/issues?q=is%3Aopen+is%3Aissue+label%3Aconference 
 * GitHub Project: https://github.com/force11/website/projects/2 
-* Private issues GitLab: #conference https://gitlab.com/FORCE11/web-presence-digital-strategy/-/issues?label_name%5B%5D=conference  
+* Private issues GitLab: #conference https://gitlab.com/FORCE11/website/-/issues 
 * Slack: #website https://force11.slack.com/archives/C01LW0EK8S1 
 
 ## How the design review works
