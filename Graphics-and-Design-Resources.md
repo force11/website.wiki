@@ -38,6 +38,10 @@ Note: the SVG is scalable, here it is at 400px and 100% screen width.
 </figure>
 </p>
 
+### logotype with strapline
+
+TBC
+
 ### logo round
 
 PNG with tranparent background.
