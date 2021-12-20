@@ -12,7 +12,7 @@ To make different size PNGs or JPGs output these from Inkscape using the SVG fil
 
 SVGs are supplied with transparent backgrounds and filled white backgrounds, use the white backgrounds for social media etc., as transparent backgrounds are rendered differently by platforms.
 
-### logotype
+### Logotype
 
 PNG with tranparent background.
 
@@ -38,11 +38,11 @@ Note: the SVG is scalable, here it is at 400px and 100% screen width.
 </figure>
 </p>
 
-### logotype with strapline
+### Logotype with strapline
 
 TBC
 
-### logo round
+### Logo round
 
 PNG with tranparent background.
 
