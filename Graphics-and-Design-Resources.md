@@ -78,7 +78,7 @@ TBC
 
 ### logo: White, and black (272727) SVGs on tranparent.
 
-White
+White text
 
 <p align="left">
 <figure>
@@ -86,7 +86,7 @@ White
 </figure>
 </p>
 
-Black 272727
+Black 272727 text
 
 <p align="left">
 <figure>
