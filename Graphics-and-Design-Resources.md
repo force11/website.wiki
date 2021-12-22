@@ -30,7 +30,7 @@ PNG with tranparent background.
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.png" alt="default" width="400">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal.png" alt="default" width="400">
 </figure>
 </p>
 
@@ -40,13 +40,13 @@ Note: the SVG is scalable, here it is at 400px and 100% screen width.
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="400">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="400">
 </figure>
 </p>
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="100%">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal.svg" alt="default" width="100%">
 </figure>
 </p>
 
@@ -60,7 +60,7 @@ PNG with tranparent background.
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logo-round.png" alt="default" width="200">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logo-round.png" alt="default" width="200">
 </figure>
 </p>
 
@@ -68,7 +68,7 @@ SVG with tranparent background.
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/b4f3a49f3d143380abf46b50c37b53e587e1e4b5/images/force11-logo/force11-logo-round.svg" alt="default" width="200">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logo-round.svg" alt="default" width="200">
 </figure>
 </p>
 
@@ -82,7 +82,7 @@ White
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal-black-272727-on-trans.svg" alt="default" width="400">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal-white-on-trans.svg" alt="default" width="400">
 </figure>
 </p>
 
