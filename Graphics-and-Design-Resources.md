@@ -90,7 +90,7 @@ Black 272727
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal-black-272727-on-trans.svg" alt="default" width="400">
+  <img src="https://raw.githubusercontent.com/force11/website/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11-logotype-horizontal-black-272727-on-trans.svg" alt="default" width="400">
 </figure>
 </p>
 
@@ -133,13 +133,13 @@ Eerie Black 272727
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/a9eecca6202f20d92b428643d574b08340644fbd/images/force11-logo/force11-logo-palette.png" alt="default" width="800">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/force11-logo/force11%20logo-palette.png" alt="default" width="800">
 </figure>
 </p>
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/a9eecca6202f20d92b428643d574b08340644fbd/images/force11-logo/force11-logo-palette.svg" width="800">
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/force11-logo/force11-logo-palette.svg" width="800">
 </figure>
 </p>
 
@@ -173,7 +173,7 @@ TBC but will use same Comfortaa font.
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/3cbd6809f682fcd8fb321a16ede3807b97fdb706/images/palettes/force11-palette%20.png" alt="default" width="100%">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/palettes/force11-palette%20.png" alt="default" width="100%">
 </figure>
 </p>
 
@@ -197,7 +197,7 @@ Download the palette [code](https://raw.githubusercontent.com/force11/website/ma
 
 <p align="left">
 <figure>
-  <img src="https://github.com/force11/website/blob/3cbd6809f682fcd8fb321a16ede3807b97fdb706/images/palettes/force11-palette%20.png" alt="default" width="100%">
+  <img src="https://github.com/force11/website/blob/3cf8485e593ef1299a8434e89ccb651ce15d248b/images/palettes/force11-palette%20.png" alt="default" width="100%">
 </figure>
 </p>
 
