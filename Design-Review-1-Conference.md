@@ -1,4 +1,4 @@
-# Design Review 1: Conference (conf-dr#1)
+# Design Review 1: Conference (conf-dr1)
 
 **Public project**
 
