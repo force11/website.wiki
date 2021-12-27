@@ -1,4 +1,4 @@
-# Design Review 3: Membership (memb dr#3)
+# Design Review 3: Membership (memb-dr#3)
 
 **Public project**
 
