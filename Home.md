@@ -9,7 +9,7 @@ To do:
 
 In progress:
 
-* [Design review #1: Conference](Design-Review-1-Conference) #conf-dr1 - Dec 21 
+* [Design review #1: Conference](Conference-Website-Reviews#design-review-1-conference-conf-dr1) #conf-dr1 - Dec 21 
 * [Design review #3: Membership](Design-Review-3-Membership) #memb-dr3 - Dec 21 
 
 Done:
