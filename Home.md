@@ -10,7 +10,7 @@ To do:
 In progress:
 
 * [Design review #1: Conference](Design-Review-1-Conference) - Dec 21 
-* [Design review #3: Membership](Design-Review-3-Membership) - Dec 21 
+* [Design review #3: Membership](Design-Review-3:-Membership - Dec 21 
 
 Done:
 
