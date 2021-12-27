@@ -2,9 +2,9 @@
 
 Here you will find a list of website reviews for FORCE11 Conference.
 
-* Design Review 1: Conference (conf-dr1) - Dec 21
+* Design Review 1: Conference #conf-rev1 - Dec 21
 
-## Design Review 1: Conference (conf-dr1)
+## Design Review 1: Conference #conf-rev1
 
 **Public project**
 
