@@ -4,6 +4,8 @@
 
 [TBC](Website-Strategy,-UX,-and-Concepts)
 
+### Website-Strategy
+
 ### UX
 
 #### Site areas
@@ -16,6 +18,10 @@
 * Events
 * Site information
 * Fundraising
+
+### Concepts 
+
+How is the website organised?
 
 ## Website Review
 
