@@ -4,7 +4,7 @@
 
 * Priorities
 * Work Packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
-* Webiste Strategy - Executive Summary
+* Website Strategy - Executive Summary
 * Working process for Committees to make use of site for their work
 
 ## Website Strategy, UX, and Concepts 
