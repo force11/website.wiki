@@ -4,6 +4,19 @@
 
 [TBC](Website-Strategy,-UX,-and-Concepts)
 
+### UX
+
+#### Site areas
+
+* Posts
+* Membership
+* [Groups](https://github.com/force11/website/wiki/Groups) 
+* Conference
+* FSCI
+* Events
+* Site information
+* Fundraising
+
 ## Website Review
 
 These are rolling work packages:
