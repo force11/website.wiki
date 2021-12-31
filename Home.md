@@ -5,11 +5,11 @@
 * Work Packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
 * 
 
-## Website-Strategy, UX, and Concepts 
+## Website Strategy, UX, and Concepts 
 
 [TBC](Website-Strategy,-UX,-and-Concepts)
 
-### Website-Strategy
+### Website Strategy
 
 Website strategy based on FORCE11 Mission and Principles, 2021 Strategic Review (ITAV), UX, and evaluation of past operations.
 
