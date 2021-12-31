@@ -2,7 +2,7 @@ Here you will find a list of website reviews for FORCE11 Website Archiving.
 
 * Website Review 4: web-archive #arch-rev4 - Dec 21
 
-## Website Review 4: web-archive #conf-rev4
+## Website Review 4: web-archive
 
 **Public project**
 
