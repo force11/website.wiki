@@ -7,19 +7,17 @@
 
 ## Website Strategy, UX, and Concepts 
 
-[TBC](Website-Strategy,-UX,-and-Concepts)
-
 ### Website Strategy
 
 Website strategy based on FORCE11 Mission and Principles, 2021 Strategic Review (ITAV), UX, and evaluation of past operations.
 
-* TBC
+* [TBC](Website-Strategy,-UX,-and-Concepts)
 
 ### UX
 
 #### FORCE11 Overall site 
 
-* FORCE11 UX
+* FORCE11 UX TBC
 
 #### Site areas
 
