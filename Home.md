@@ -35,6 +35,7 @@ In progress:
 
 * [Website Review #1: Conference](Conference-Website-Review#website-review-1-conference-conf-rev1) #conf-rev1 - Dec 21 
 * [Website Review #3: Membership](Membership-Site-Review#design-review-3-membership-memb-rev3) #memb-rev3 - Dec 21 
+* [Work package #4: Website Archiving](https://github.com/force11/website/wiki/Website-Archiving) #wp4 #archive - Dec 21 
 
 Done:
 
