@@ -2,7 +2,7 @@
 
 ## Summary
 
-* Work Package [summaries and status](https://github.com/force11/website/projects/7)
+* Work Package - [summaries and status](https://github.com/force11/website/projects/7)
 * 
 
 ## Website-Strategy, UX, and Concepts 
