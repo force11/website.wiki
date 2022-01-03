@@ -1,12 +1,10 @@
-# Mission, Goals, Milestones
+# Groups: Mission - Strategic Goals, Milestones, and Work Packages
 
-## 2022
+## Mission
 
-### Mission
+### Mission FORCE11
 
-#### Mission FORCE11
-
-Mission: /info/force11-governance/ 
+See FORCE11 mission: /info/force11-governance/ 
 
 Mission:
 
@@ -21,7 +19,7 @@ Guiding Principles:
 * Dedicated to Mobilization and Harmonization
 * Transparent and Collaborative
 
-#### Mission Groups
+### Strategic goals for groups
 
 Which parts of the FORCE11 mision should Groups focus on?
 
@@ -29,14 +27,14 @@ TBC
 
 e.g., Re: FORCE11 Mission it would look like we should be targetting sectors of groups?
 
-#### Goals
+### Goals
 
 * Support and make visible the different types of groups FORCE11 has: Working Groups, Committees.
 * Implement an efficient technical systems for groups - old and new systems are not adequate for requirements
 * Reward and show off the work of groups, and group members
 * Make a plan for groups
 
-#### Milestones
+### Milestones
 
 * Support groups committee, establish close working
 * Create plan for groups for web and groups committee functioning
