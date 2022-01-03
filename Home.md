@@ -30,7 +30,7 @@ These are very broad categories. Specific site areas will use groups of three pe
 * Humanities and STEM scholars
 * Scholarly publishers
 
-#### Site areas
+#### Site area personas
 
 * Posts
 * Membership
