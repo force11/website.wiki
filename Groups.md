@@ -69,5 +69,5 @@ UX can be seen in the work packages that get put together in wiki Projects Page 
 
 Specific work package descriptions and then the associated tasks can be seen here:
 
-* **Work package: Groups #grou-wp5 #groups - Jan 2022**
+* **Work package: Groups #wp5 #groups - Jan 2022**
 
