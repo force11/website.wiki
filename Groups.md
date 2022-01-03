@@ -19,7 +19,7 @@ Guiding Principles:
 * Dedicated to Mobilization and Harmonization
 * Transparent and Collaborative
 
-### Strategic goals for groups
+### Strategic goals for Groups
 
 Which parts of the FORCE11 mision should Groups focus on?
 
