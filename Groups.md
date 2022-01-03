@@ -1,6 +1,6 @@
-# Groups: Mission - Strategic Goals, Milestones, and Work Packages
+# Groups: Mission - Strategic Goals, Milestones, Personas and UX, and Work Packages
 
-## Mission
+## Mission - Strategic Goals
 
 ### Mission FORCE11
 
@@ -34,7 +34,7 @@ e.g., Re: FORCE11 Mission it would look like we should be targetting sectors of 
 * Reward and show off the work of groups, and group members
 * Make a plan for groups
 
-### Milestones
+## Milestones
 
 * Support groups committee, establish close working
 * Create plan for groups for web and groups committee functioning
@@ -69,9 +69,5 @@ UX can be seen in the work packages that get put together in wiki Projects Page 
 
 Specific work package descriptions and then the associated tasks can be seen here:
 
-* Work package: Groups #grou-wp5 #groups - Jan 2022
-
-
-
-
+* **Work package: Groups #grou-wp5 #groups - Jan 2022**
 
