@@ -4,17 +4,18 @@
 
 ## Change way of working to support regular updates (goals)
 
-* FORCE11 Digital Strategy and user personas. Key points:
-  * Monitor against SEO and operations goals: conference; summer school; working groups; and editorial
-  * Introduce DevOps and Agile methods so site can be incrementally updated by FORCE11 organisation 
-  * Reduce costs
-  * Enable back office and community workflows
-  * Turnaround digital presence from survive to thrive: Technical overhead of Drupal has prevented wider development input from organisation and community
-  * Ease of use: posting, adding new designs for campaigns
-  * Increase revenues: profile with funders, conference, member donations, and merchandise
-  * Enable membership/ CRM management: community development 
-  * Enable GitHub/Lab community use
-  * Security: moderate user signup; spam control; disaster recovery in place and tested
+FORCE11 Digital Strategy and user personas. Key points:
+
+* Monitor against SEO and operations goals: conference; summer school; working groups; and editorial
+* Introduce DevOps and Agile methods so site can be incrementally updated by FORCE11 organisation 
+* Reduce costs
+* Enable back office and community workflows
+* Turnaround digital presence from survive to thrive: Technical overhead of Drupal has prevented wider development input from organisation and community
+* Ease of use: posting, adding new designs for campaigns
+* Increase revenues: profile with funders, conference, member donations, and merchandise
+* Enable membership/ CRM management: community development 
+* Enable GitHub/Lab community use
+* Security: moderate user signup; spam control; disaster recovery in place and tested
 
 ## Site personas (evaluation)
 
