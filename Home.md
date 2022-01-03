@@ -17,9 +17,18 @@ Website strategy based on FORCE11 Mission and Principles, 2021 Strategic Review 
 
 ### UX
 
-#### FORCE11 Overall site 
+#### FORCE11 personas
 
-* FORCE11 UX TBC
+These are very broad categories. Specific site areas will use groups of three personas to evaluate performance.
+
+* Early Career Researchers (ECR)
+* Global south scholars
+* Open science community
+* Community decision makers
+* Open infrastructure builders
+* Funders
+* Humanities and STEM scholars
+* Scholarly publishers
 
 #### Site areas
 
