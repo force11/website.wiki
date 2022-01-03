@@ -4,7 +4,7 @@
 
 ### Mission FORCE11
 
-See FORCE11 mission: /info/force11-governance/ 
+See FORCE11 mission: /info/force11-governance/ https://www.force11.org/about/mission-and-guiding-principles
 
 Mission:
 
