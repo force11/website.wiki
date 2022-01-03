@@ -25,11 +25,11 @@ The current strategy can be summarized as:
 
 ### B. UX
 
-#### FORCE11 personas
-
 Brief intro on [how personas are used to drive development and evaluation](UX-and-Personas).
 
 These are very broad categories. Specific site areas (Posts, Membership, Groups, etc.) will use three personas each to evaluate needs and performance.
+
+#### FORCE11 personas
 
 * Early Career Researchers (ECR)
 * Global south scholars
