@@ -23,9 +23,9 @@ Thank you 😃 - the FORCE11 Website Committee
 1. Working process for Committees to make use of the site for their work
 1. Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 
-## Web Dev: Digital strategy, UX, and Content Organization Concepts 
+## Web Dev: Website strategy, UX, and Content Organization Concepts 
 
-### A. Digital strategy
+### A. Website strategy
 
 The website strategy uses the following as its basis — [FORCE11 Mission and Principles](https://www.force11.org/about/mission-and-guiding-principles), and the organisational priorities (goals) identified in the 2021 Organisation Strategic Review (based on the process of [It Takes a Village](https://academiccommons.columbia.edu/doi/10.7916/D89G70BS) — ITAV). These are then put into a UX Personas planning and evaluation process. Each organizational area or committee then works with the _UX and personas process_ to steer its site use.
 
