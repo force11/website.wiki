@@ -18,6 +18,8 @@ The website strategy uses the FORCE11 Mission and Principles, and the organisati
 The current strategy can be summarized as:
 
 * Turnaround digital presence from survive to thrive: Technical overhead of Drupal has prevented wider development input from organisation and community
+* Introduce UX working methods
+* Rationalize: technology, graphic design resources, tool chains, and knowledge management (AKA documentation)
 
 ### UX
 
