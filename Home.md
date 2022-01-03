@@ -1,4 +1,4 @@
-# Welcome to the FORCE11 Website Sevelopment Wiki!
+# Welcome to the FORCE11 Website Development Wiki!
 
 > Support documentation site [_FORCE11 Web Guide_](https://force11.github.io/website/)
 
