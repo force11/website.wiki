@@ -3,17 +3,21 @@
 ## Summary
 
 * Priorities - [Issue list](https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen) - Current priorities are: new site launch, and workflow handovers for Committees
-* Work Packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
-* Website Strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
+* Work packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
+* Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 * Working process for Committees to make use of the site for their work
 
-## Website Strategy, UX, and Concepts 
+## Website strategy, UX, and content organisation concepts 
 
-### Website Strategy
+### Website strategy
 
-Website strategy based on FORCE11 Mission and Principles, 2021 Strategic Review (ITAV), UX, and evaluation of past operations.
+The website strategy uses the FORCE11 Mission and Principles, and the organisational priorities (goals) identified in the 2021 Organisation Strategic Review (ITAV). These are then put into a UX Personas planning and evaluation process. Each organiational area or committee then works with the UX and personas process for its use the site.
 
-* [TBC](Website-Strategy,-UX,-and-Concepts)
+* Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
+
+The current strategy can be summarized as:
+
+* Turnaround digital presence from survive to thrive: Technical overhead of Drupal has prevented wider development input from organisation and community
 
 ### UX
 
