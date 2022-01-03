@@ -29,7 +29,7 @@ The current strategy can be summarized as:
 
 Brief intro on [how personas are used to drive development and evaluation](UX-and-Personas).
 
-These are very broad categories. Specific site areas (Posts, Membership, Groups, etc.) will use groups of three personas to evaluate performance.
+These are very broad categories. Specific site areas (Posts, Membership, Groups, etc.) will use three personas each to evaluate needs and performance.
 
 * Early Career Researchers (ECR)
 * Global south scholars
