@@ -4,7 +4,7 @@
 
 * Priorities - [Issue list](https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen) - Current priorities are: new site launch, and workflow handovers for Committees
 * Work Packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
-* Website Strategy - Executive Summary
+* Website Strategy - [Executive Summary](execsum)
 * Working process for Committees to make use of the site for their work
 
 ## Website Strategy, UX, and Concepts 
