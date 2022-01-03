@@ -23,7 +23,7 @@ Thank you 😃 - the FORCE11 Website Committee
 1. Working process for Committees to make use of the site for their work
 1. Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 
-## Web Dev: Website strategy, UX, and Content Organization Concepts 
+## Web Dev: Website strategy, UX, and Content Models
 
 ### A. Website strategy
 
@@ -37,7 +37,7 @@ The current strategy can be summarized as:
 * Introduce UX working methods
 * Rationalize: technology, graphic design resources, tool chains, and knowledge management (AKA documentation)
 
-### B. UX
+### B. UX process
 
 Brief intro on [how personas are used to drive development and evaluation](UX-and-Personas).
 
@@ -65,9 +65,11 @@ These are very broad categories. Specific site areas (Posts, Membership, Groups,
 * Site information
 * Fundraising
 
-### C. Content Organization Concepts
+### C. Content models
 
 Information design, organisational models, design concepts, graphics ideas?
+
+
 
 
 
