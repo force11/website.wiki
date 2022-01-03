@@ -1,8 +1,8 @@
 Here you will find a list of website reviews for FORCE11 Conference.
 
-* Work package 1: Conference #wp1 - Dec 21
+* Work package 1: #conference #wp1 - Dec 21
 
-## Website Review 1: Conference #conf-rev1
+## Work package 1: #conference #wp1
 
 **Public project**
 
@@ -24,7 +24,7 @@ Conference: Web project plan TBC
 * Private issues GitLab: #conference https://gitlab.com/FORCE11/website/-/issues 
 * Slack: #website https://force11.slack.com/archives/C01LW0EK8S1 
 
-## How the website review works
+## How work packages are organized
 
 The reviews are small work packages that are coordinated mainly using GitHub issues and Slack. The coordinator will work with the Web Committee.
 
