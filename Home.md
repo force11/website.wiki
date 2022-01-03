@@ -1,10 +1,18 @@
-# Welcome to the FORCE11 website development wiki!
+# Welcome to the FORCE11 Website Sevelopment Wiki!
 
 > Support documentation site [_FORCE11 Web Guide_](https://force11.github.io/website/)
 
 ## Support & contact
 
+Need support, have a question, or comment to make please get in touch 😃
 
+🩹 Support: Raise a ticket via email: contact-project+force11-website-23189747-issue-@incoming.gitlab.com
+
+🐛 Bugs / Issues: Raise a [GitHub issue](https://github.com/force11/website/issues)
+
+🟠 Chat: Have a question then head over to our [#Slack channel](https://force11.slack.com/archives/C01LW0EK8S1)
+
+📧 e-mail: site-contact@force11.org
 
 ## Summary
 
