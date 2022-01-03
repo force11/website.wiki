@@ -13,7 +13,7 @@
 
 ### Website strategy
 
-The website strategy uses the FORCE11 Mission and Principles, and the organisational priorities (goals) identified in the 2021 Organisation Strategic Review (ITAV). These are then put into a UX Personas planning and evaluation process. Each organiational area or committee then works with the UX and personas process for its use the site.
+The website strategy uses the following as its basis — FORCE11 Mission and Principles, and the organisational priorities (goals) identified in the 2021 Organisation Strategic Review (based on the process of It Takes a Village — ITVA). These are then put into a UX Personas planning and evaluation process. Each organiational area or committee then works with the UX and personas process to steer its site use.
 
 * Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 
