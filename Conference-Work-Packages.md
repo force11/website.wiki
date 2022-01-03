@@ -1,6 +1,6 @@
 Here you will find a list of website reviews for FORCE11 Conference.
 
-* Website Review 1: Conference #conf-rev1 - Dec 21
+* Work package 1: Conference #wp1 - Dec 21
 
 ## Website Review 1: Conference #conf-rev1
 
