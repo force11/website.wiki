@@ -11,9 +11,7 @@ Reference examples provided for _Groups_
 
 ### UX Personas: How it works
 
-User Experience (UX) analysis method works by describing user groups and defining these as personas. Needs and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what questions arise. 
-
-It is the answers to these questions that then defines the parameters of the required brand.
+User Experience (UX) analysis method works by describing user groups and defining these as personas. Wants and problems are then assigned to the personas and the UX process is to storyboard the personas 'experience' with say your website to see how to satisfy these personas and what questions arise. 
 
 **Example process**
 
@@ -38,9 +36,5 @@ It is the answers to these questions that then defines the parameters of the req
 
 Groups Personas have been through one round of development (Dec 21: SW, TC)
 
-Personas
-
-1. Proposer; 
-1. Participant; 
-1. Peer
+See the groups UX Plan [here](Groups).
 
