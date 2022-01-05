@@ -25,7 +25,7 @@ Which parts of the FORCE11 mision should Groups focus on?
 
 TBC
 
-e.g., Re: FORCE11 Mission it would look like we should be targetting sectors of groups?
+e.g., Re: FORCE11 Mission it would look like we should be targetting sectors for groups?
 
 ### Goals
 
