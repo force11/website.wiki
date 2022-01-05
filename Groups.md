@@ -1,6 +1,6 @@
-# Groups: Mission - Strategic Goals, Milestones, Personas and UX, and Work Packages
+# Groups: Strategic Goals, Milestones, Personas and UX, and Work Packages
 
-## Mission - Strategic Goals
+## Strategic Goals
 
 ### Mission FORCE11
 
