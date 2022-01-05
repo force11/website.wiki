@@ -3,7 +3,7 @@ There are two work processes for committees to input into the site:
 * **UX persona and process setup** for committees to be able to run UX design and evaluation processes - 4 hours setup.
 * **Work packages management** using GitHub wiki, projects, and issues - 30 minutes minimum setup, depending on work package size
 
-Reference examples provided for _Groups_
+Reference examples provided for _Groups_. See the groups UX Plan [here](Groups); followed by Groups work package management here.
 
 ## UX persona and process setup for committees 
 
@@ -26,15 +26,15 @@ User Experience (UX) analysis method works by describing user groups and definin
 
 ## Example personas
 
-### Personas: Overall website
-
-* Members
-* Researchers
-* Stakeholder scholcomms organisations
-
 ### Personas: Groups  
 
 Groups Personas have been through one round of development (Dec 21: SW, TC)
 
 See the groups UX Plan [here](Groups).
+
+### Personas: Overall website
+
+* Members
+* Researchers
+* Stakeholder scholcomms organisations
 
