@@ -1,4 +1,4 @@
-# UX Plan: 
+# UX Plan: Groups
 
 ## Contents
 
