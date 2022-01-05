@@ -2,6 +2,8 @@
 
 > Support documentation site [_FORCE11 Web Guide_](https://force11.github.io/website/)
 
+> _Development Wiki_ https://github.com/force11/website/wiki
+
 ## Support & contact
 
 Need support, have a question, or comment to make please get in touch 😃
@@ -18,7 +20,7 @@ Thank you 😃 - the FORCE11 Website Committee
 
 ## Summary
 
-1. Priorities - [Issue list](https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen) - Current priorities: new site launch, and workflow handovers for Committees
+1. Priorities: new site launch, and workflow handovers for Committees. Related [Issue list](https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen) 
 1. Work packages - high-level [summaries and status](https://github.com/force11/website/projects/7)
 1. Working process for Committees to make use of the site for their work
 1. Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
