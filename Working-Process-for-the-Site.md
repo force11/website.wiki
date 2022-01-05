@@ -30,6 +30,10 @@ User Experience (UX) analysis method works by describing user groups and definin
 
 Groups Personas have been through one round of development (Dec 21: SW, TC)
 
+1. Proposer; 
+1. Participant; 
+1. Peer
+
 See the groups UX Plan [here](Groups).
 
 ### Personas: Overall website
