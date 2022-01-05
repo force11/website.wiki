@@ -45,3 +45,33 @@ See the groups UX Plan [here](Groups).
 * Researchers
 * Stakeholder scholcomms organisations
 
+
+***
+
+
+## Instructions: Work packages
+
+Work packages that are coordinated using GitHub wiki and GitHub issues and Slack. If a private work package is needed with a private GitHub repository or GitLab project can be used. 
+
+A coordinator from a FORCE11 Committee will need to be assigned responsibility for a work package and will work with the Web Committee.
+
+### Process
+
+1. Review coordinator appointed
+1. Short description made
+1. A limited number of goals are set
+1. Deadline date set
+1. Task assigned and resolved
+
+### Tools and protocols
+
+1. Use one GitHub wiki for all of a Committee work package descriptions
+1. Use one GitHub Project for all of a Committees work packages
+1. Use GitHub tasks to log jobs
+1. use GitHub Labels to ID tasks etc. Use work package number #wp1 etc., use short committee name to ID work packages #groups etc.
+
+### Examples: 
+
+* Wiki descriptions - [Conference Work Packages](Conference-Work-Packages)
+* Project - [Conference Project Kanban tracking](https://github.com/force11/website/projects/2)
+* Labels and issues - [#conference](https://github.com/force11/website/issues?q=is%3Aissue+is%3Aopen+label%3Aconference) and [#wp1](https://github.com/force11/website/issues?q=label%3Awp1+) - labels allow for filtering of issues
