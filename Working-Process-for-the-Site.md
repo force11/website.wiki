@@ -77,3 +77,8 @@ A coordinator from a FORCE11 Committee will need to be assigned responsibility f
 * Wiki descriptions - [Conference Work Packages](Conference-Work-Packages)
 * Project - [Conference Project Kanban tracking](https://github.com/force11/website/projects/2)
 * Labels and issues - [#conference](https://github.com/force11/website/issues?q=is%3Aissue+is%3Aopen+label%3Aconference) and [#wp1](https://github.com/force11/website/issues?q=label%3Awp1+) - labels allow for filtering of issues
+
+### Overviews
+
+* Work packages in progress - https://github.com/force11/website/projects/7
+* Site priorities - https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen
