@@ -1,8 +1,17 @@
-# Groups: Strategic Goals, Milestones, Personas and UX, and Work Packages
+# UX Plan: 
 
-## Strategic Goals
+## Contents
 
-### Mission FORCE11
+* Groups: Strategic goals and milestones, 
+* Personas and UX, and 
+* Work packages
+   * Work package: Groups #wp5 #groups - Jan 2022
+
+***
+
+## Groups: Strategic Goals and Milestones
+
+See where Groups fit into FORCE11 Mission and Priciples, as well as ITAV 2021 strategic evaluation.
 
 See FORCE11 mission: https://www.force11.org/about/mission-and-guiding-principles
 
@@ -34,14 +43,14 @@ e.g., Re: FORCE11 Mission it would look like we should be targetting sectors for
 * Reward and show off the work of groups, and group members
 * Make a plan for groups
 
-## Milestones
+### Milestones
 
 * Support groups committee, establish close working
 * Create plan for groups for web and groups committee functioning
 * Implement better technical system
 * Have an evaluation framework for work on supporting groups
 
-## Personas and UX, monitoring and evaluation
+## Personas and UX 
 
 ### Personas: Groups 
 
