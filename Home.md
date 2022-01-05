@@ -25,7 +25,7 @@ Thank you 😃 - the FORCE11 Website Committee
 1. [Working process](Working-Process-for-the-Site) for Committees to make use of the site for their work
 1. Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 
-## Web Dev: Website strategy, UX, and Content Models
+## Web Dev: Website strategy, UX process, and content models
 
 ### A. Website strategy
 
