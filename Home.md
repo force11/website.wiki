@@ -41,7 +41,7 @@ The current strategy can be summarized as:
 
 ### B. UX process
 
-Brief intro on [how personas are used to drive development and evaluation](UX-and-Personas).
+Brief intro on [how personas are used to drive development and evaluation](Working-Process-for-the-Site).
 
 These are very broad categories. Specific site areas (Posts, Membership, Groups, etc.) will use three personas each to evaluate needs and performance.
 
