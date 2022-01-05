@@ -5,8 +5,8 @@ There are two work processes for committees to input into the site:
 
 Reference examples provided for _Groups_: 
 
-UX persona and process setup: See the _Groups UX Plan_ [here](Groups) - 4 hours setup; 
-Work packages management: followed by Groups work package management here - minimum 30 minutes setup per work package, but depends on work package size.
+* UX persona and process setup: See the _Groups UX Plan_ [here](Groups) - 4 hours setup; 
+* Work packages management: followed by Groups work package management here - minimum 30 minutes setup per work package, but depends on work package size.
 
 ## UX persona and process setup for committees 
 
