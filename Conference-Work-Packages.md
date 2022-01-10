@@ -14,7 +14,7 @@ Assigned to: Osman Aldirdiri. AND conference committee members of BoD, plus?
 
 1. Check site Conference content: About FORCE11 annual conference section; Landing pages for past conferences; point of contact for conference.
 1. Conference hero for: homepage and About FORCE11 annual conference section
-1. This should be an advert for conference videos on YouTube, with a page on the site listing them, before jumping off
+1. There should be an advert for conference videos on YouTube, with a page on the site listing them, before jumping off
 1. Present an end of conference reporting page for FORCE2021
 1. Page with: report link/embed, video links, schedule of talks and speakers made as a table and pasted into site (we can make responsive tables), plus list of links to reviews and reports. This can all be on a long page that can be updated and start with the minimum.
 
