@@ -1,37 +1,14 @@
-Here you will find a list of website reviews for FORCE11 Conference.
+## Work packages
 
-* Work package 1: #conference #wp1 - Dec 21
+See GitHub Project and Issues: https://github.com/force11/website/projects/2 
 
-## Work package 1: #conference #wp1
+* Work package 1: Site launch #conference #wp1conf - Dec 21
 
-**Public project**
+## Work package 1: Site launch 
 
 Start date: 17 Dec 21
 
 Assigned to: Osman Aldirdiri. AND conference committee members of BoD, plus?
-
-Web committee contact: Simon Worthington simon.worthington@tib.eu 
-
-Conference: UX Personas TBC
-
-Conference: Web project plan TBC
-
-## Contact details:
-
-* Dev site: https://staging2.simonw59.sg-host.com/ off-web credentials, un: f11 pw: Y83dGP&xJAyy
-* GitHub Issue: #conference #conf-dr1 https://github.com/force11/website/issues?q=is%3Aopen+is%3Aissue+label%3Aconference 
-* GitHub Project: https://github.com/force11/website/projects/2 
-* Private issues GitLab: #conference https://gitlab.com/FORCE11/website/-/issues 
-* Slack: #website https://force11.slack.com/archives/C01LW0EK8S1 
-
-## How work packages are organized
-
-The reviews are small work packages that are coordinated mainly using GitHub issues and Slack. The coordinator will work with the Web Committee.
-
-1. Review coordinator appointed
-1. A limited number of goals are set
-1. Deadline date set
-1. Task assigned and resolved
 
 ### Goals
 
@@ -43,8 +20,4 @@ The reviews are small work packages that are coordinated mainly using GitHub iss
 
 ### Deadline date
 
-TBC
-
-### Tasks
-
-See: https://github.com/force11/website/projects/2 
+14 Jan 2022
