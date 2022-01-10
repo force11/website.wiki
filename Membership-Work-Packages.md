@@ -12,7 +12,7 @@ Assigned to: Membership Committee - Todd; Heather; Simon
 
 ### Goals
 
-1. Edit content for public membership pages
+1. Edit content for public membership pages - see https://github.com/force11/website/issues/164 
 1. Ensure limited number of member profile fields are public
 1. Assign 2021 Membership in CiviCRM
 1. Add ORCID validation
