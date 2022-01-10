@@ -1,4 +1,4 @@
-See GitHub project: https://github.com/force11/website/projects/15?add_cards_query=is%3Aopen
+See GitHub project: https://github.com/force11/website/projects/15 
 
 ## Jan 2022
 
