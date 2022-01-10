@@ -30,13 +30,13 @@ Thank you 😃 - the FORCE11 Website Committee
 Each site area has one Wiki Page and one GitHub project containing all work package information.
 
  - Info Pages: [Wiki page](About-Info-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/12) 
- - Groups:  Wiki page GitHub project 
- - Membership: Wiki page GitHub project 
- - Conference: Wiki page GitHub project 
- - Fundraising: Wiki page GitHub project 
- - FSCI: Wiki page GitHub project
- - Statutory pages: Wiki page GitHub project
- - Releases proofing: Wiki page GitHub project
+ - Groups: [Wiki page](Groups-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/11)
+ - Membership: [Wiki page](Membership-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/5) 
+ - Conference: [Wiki page](Conference-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/2) 
+ - Fundraising: [Private Google doc](https://docs.google.com/document/d/1QrYHduuOUGiPIR97gzfBG2IkL3AVaRxebHRWRVqe8cE/edit#heading=h.5enfkvpmupcq) | [GitHub project](https://github.com/force11/website/projects/6) 
+ - FSCI: [Wiki page](FSCI-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/13)
+ - Statutory pages: [Wiki page](TnC-and-Statutory-Pages-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/14)
+ - Releases proofing: [Wiki page](Releases.-Poofing,-Style-Sheets,-Quality-Assurance) | [GitHub project](https://github.com/force11/website/projects/15)
 
 ## Web Dev: Website strategy, UX process, and content models
 
