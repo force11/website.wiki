@@ -25,6 +25,19 @@ Thank you 😃 - the FORCE11 Website Committee
 1. [Working process](Working-Process-for-the-Site) for Committees to make use of the site for their work
 1. Website strategy - [Executive Summary](Digital-Strategy-Exec-Summary)
 
+## Work package Wiki pages and GitHub Projects
+
+Each site area has one Wiki Page and one GitHub project containing all work package information.
+
+ - Info Pages: [Wiki page](About-Info-Work-Packages) | [GitHub project](https://github.com/force11/website/projects/12) 
+ - Groups:  Wiki page GitHub project 
+ - Membership: Wiki page GitHub project 
+ - Conference: Wiki page GitHub project 
+ - Fundraising: Wiki page GitHub project 
+ - FSCI: Wiki page GitHub project
+ - Statutory pages: Wiki page GitHub project
+ - Releases proofing: Wiki page GitHub project
+
 ## Web Dev: Website strategy, UX process, and content models
 
 ### A. Website strategy
