@@ -1,5 +1,3 @@
-# UX Plan: Groups
-
 ## Contents
 
 * Groups: Strategic goals and milestones, 
