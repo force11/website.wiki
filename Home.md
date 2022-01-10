@@ -73,7 +73,7 @@ These are very broad categories. Specific site areas (Posts, Membership, Groups,
 
 * Posts
 * Membership
-* [Groups](https://github.com/force11/website/wiki/Groups) 
+* [Groups](UX-Plan-Groups) 
 * Conference
 * FSCI
 * Events
