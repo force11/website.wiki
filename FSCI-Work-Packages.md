@@ -8,7 +8,7 @@ GitHub project and issues: https://github.com/force11/website/projects/13
 
 Start date: 10 Jan 22
 
-Assigned to: Membership Committee - Marty, +
+Assigned to: FSCI - Marty, +
 
 ### Goals
 
