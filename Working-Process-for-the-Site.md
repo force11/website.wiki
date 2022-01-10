@@ -39,7 +39,7 @@ Groups Personas have been through one round of development (Dec 21: SW, TC)
 1. Participant; 
 1. Peer
 
-See the groups UX Plan [here](Groups).
+See the groups UX Plan [here](UX-Plan-Groups).
 
 ### Personas: Overall website
 
