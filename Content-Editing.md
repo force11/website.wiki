@@ -80,7 +80,9 @@ The site now operates using Git and staging versions. These facilities can be ma
 </figure>
 </p>
 
-## Info Pages
+## Content types
+
+### Info Pages
 
 Note the info pages use an automatic Table of Contents generation left, all H2 headers will be listed left. It can be customised to list headers below H2.
 
