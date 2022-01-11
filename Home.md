@@ -18,6 +18,10 @@ Need support, have a question, or comment to make please get in touch 😃
 
 Thank you 😃 - the FORCE11 Website Committee
 
+## Content editing guide
+
+See the following wiki page [Content-Editing](Content-Editing)
+
 ## Summary
 
 1. Priorities: new site launch; and workflow handovers for Committees. Related [Issue list](https://github.com/force11/website/projects/10?add_cards_query=is%3Aopen) 
