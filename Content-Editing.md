@@ -28,6 +28,27 @@ For support see the Wiki homepage.
 </figure>
 </p>
 
+## Gutenberg Editor
+
+The [Gutenberg Editor](https://wordpress.org/gutenberg/) uses the Google backed concept of [Web Components](https://developers.google.com/web/fundamentals/web-components/) where each part of a webpage is an independent component.
+
+In the screenshot you'll see the editor centre and left available blocks that can inserted. 
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1641916127549.png" alt="default" width="80%">
+</figure>
+</p>
+
+## Image library
+
+Please note to use the image folders for keeping a tidy organisation of images and media. Files can be moved between folders without affecting their links. Note you can also make new folders as needed.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1641916345928.png" alt="default" width="80%">
+</figure>
+</p>
 
 ## Info Pages
 
