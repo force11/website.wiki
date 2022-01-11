@@ -4,8 +4,14 @@ For support see the Wiki homepage.
 
 ## Tools we use on the new site:
 
-* **Access Control Levels (ACLs) and publishing workflow:** [Publish Press](https://publishpress.com/) is used, this offers fine grained Access Control Levels as well as a publishing pitching and submission workflow. 
-* **Listing content, adding content, or editing:** This is done though the normal Wordpress interface and what types of content you can edit or add depends on your ACLs.
+### Access Control Levels (ACLs) and publishing workflow
+
+[Publish Press](https://publishpress.com/) is used, this offers fine grained Access Control Levels as well as a publishing pitching and submission workflow. 
+
+### Listing content, adding content, or editing
+
+This is done though the normal Wordpress interface and what types of content you can edit or add depends on your ACLs.
+
   * Listing - Go to top left FORCE11 > Dashboard
 
 <p align="left">
@@ -30,7 +36,9 @@ For support see the Wiki homepage.
 </figure>
 </p>
 
-* **Content editor:** Gutenberg Editor
+### Content editor
+
+**Gutenberg Editor**
 
 The [Gutenberg Editor](https://wordpress.org/gutenberg/) uses the Google backed concept of [Web Components](https://developers.google.com/web/fundamentals/web-components/) where each part of a webpage is an independent component.
 
@@ -42,7 +50,7 @@ In the screenshot you'll see the editor centre and left available blocks that ca
 </figure>
 </p>
 
-* **Image library**
+### Image library
 
 Please note to use the image folders for keeping a tidy organisation of images and media. Files can be moved between folders without affecting their links. Note you can also make new folders as needed.
 
@@ -52,7 +60,7 @@ Please note to use the image folders for keeping a tidy organisation of images a
 </figure>
 </p>
 
-* **Template and custom styles editing**
+### Template and custom styles editing
 
 We use the [Elementor](https://elementor.com/) Wordpress framework for editing templates and making custom styled pages. Elementor allows to easy and advanced UI features and design to be brought to the site. Due to its powerful customization Elementor access is kept to site administrators only as core site templates can be edited. 
 
@@ -73,6 +81,20 @@ The site now operates using Git and staging versions. These facilities can be ma
 </p>
 
 ## Info Pages
+
+Note the info pages use an automatic Table of Contents generation left, all H2 headers will be listed left. It can be customised to list headers below H2.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1641918570999.png" alt="default" width="80%">
+</figure>
+</p>
+
+Some pages in the Info area are made with Elementor or speacil Gutenberg blocks. If you need a change to something that cannot be edited please contact support.
+
+
+
+
 
 
 
