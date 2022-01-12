@@ -15,6 +15,7 @@ Assigned to: Todd, Simon
 ### Goals
 
 1. Create and proof written content for Groups pages - the pages will be listed as tasks in the associated project. There are essentially two pages with group info: /create-group/ and /info/working-group-guidelines/ . Note for the initial launch profiling Committees has not yet been dealt with, but this will be a priority ASAP post launch.
+1. Document groups creation workflow for moderators
 
 ### Deadline date
 
