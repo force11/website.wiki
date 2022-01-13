@@ -80,6 +80,28 @@ The site now operates using Git and staging versions. These facilities can be ma
 </figure>
 </p>
 
+## Content editing
+
+Editing from a content listing.
+
+Under the title, left, an edit link will appear on rollover
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1642078628856.png" alt="default" width="80%">
+</figure>
+</p>
+
+### Adding tags
+
+Right-hand side there should be a Tag drop down. Open it, and then type in a tag. If the tag exists already it will be listed underneath for editing, if not you can press enter to complete the tag.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1642078515126.png" alt="default" width="80%">
+</figure>
+</p>
+
 ## Content types
 
 ### Info Pages
