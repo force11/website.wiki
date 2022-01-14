@@ -106,14 +106,22 @@ Right-hand side there should be a Tag drop down. Open it, and then type in a tag
 
 FSCI is made up of three page types:
 
-* About FSCI
-* FSCI Institutes
-* FSCI Pages
+* About FSCI - this acts as the homepage for FSCI
+* FSCI Institutes - Landing pages for each Institute event
+* FSCI Pages - sub-pages for Institute events
 
 And there are two other components:
 
-* Sections (content blocks that can placed around teh site)
+* Sections (content blocks that can placed around the site)
 * Menus - Individual menus made for FSCI Institutes
+
+### How to edit FSCI pages and components
+
+* About FSCI - Content type: Page. This page is reserved for users with access and training in Elementor. If you do not have access raise a Github issue for an edit or access.
+* FSCI Institutes - Content type: FSCI. These can be edited by FORCE and FSCI organisers. For Creation raise an issue in GitHub. To give access to individual FSCI institute committees or volunteers message support and a custom ACL groups can be made.
+* FSCI sub-pages - Content type: FSCI Posts. These can be edited by FORCE and FSCI organisers. For Creation raise an issue in GitHub. To give access to individual FSCI institute committees or volunteers message support and a custom ACL groups can be made. Special access for creation can be given after site training.
+* Sections - Elementor templates. This page is reserved for users with access and training in Elementor. If you do not have access raise a Github issue for an edit or access. Sections can be placed around the site, or under groups of pages and a wdie variety of features are available. See examples here on the [_FORCE11 Web Guide_](https://force11.github.io/website/#/graphics?id=site-sections) and more on the [Elementor home site](https://elementor.com/).
+* Menus - Wordpress menus linked to FSCI or FSCI Posts. Editing access is restricted, but can be made available to trained users.
 
 Here are screenshot examples of the above:
 
