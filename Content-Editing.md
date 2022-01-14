@@ -110,10 +110,13 @@ FSCI is made up of three page types:
 * FSCI Institutes - Landing pages for each Institute event
 * FSCI Pages - sub-pages for Institute events
 
-And there are two other components:
+And there are five other components:
 
 * Sections (content blocks that can placed around the site)
 * Menus - Individual menus made for FSCI Institutes
+* Menu section - this is used to link the menu to then content in FSCI and FSCI Posts - it generates a Elementor-template id [elementor-template id="143806"]
+* Elementor ID [elementor-template id="143806"] - use in FSCI and FSCI Posts to link menus
+* FSCI Institute image - this is used in the Section Hero, and by all pages and summary parts in FSCI and FSCI Posts (Dimensions 1200 x 675 px)
 
 ### How to edit FSCI pages and components
 
