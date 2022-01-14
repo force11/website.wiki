@@ -102,6 +102,53 @@ Right-hand side there should be a Tag drop down. Open it, and then type in a tag
 </figure>
 </p>
 
+## FSCI
+
+FSCI is made up of three page types:
+
+* About FSCI
+* FSCI Institutes
+* FSCI Pages
+
+And there are two other components:
+
+* Sections (content blocks that can placed around teh site)
+* Menus - Individual menus made for FSCI Institutes
+
+Here are screenshot examples of the above:
+
+### About FSCI
+
+This is a special page that uses the Elementor editor to configure the page. Special access is needed to edit this page as the Elmentor editor can change the whole layout design and special training is needed.
+
+When access is granted an edit with Elemenor edit button will appear top left.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1642159476131.png" alt="default" width="80%">
+</figure>
+</p>
+
+### FSCI Institute Pages
+
+These will be editable. Access to create and delete these pages will be limited.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/1642159507919.png" alt="default" width="80%">
+</figure>
+</p>
+
+### FSCI Pages
+
+These will be editable. Access to create and delete these pages will be limited.
+
+<p align="left">
+<figure>
+  <img src="https://raw.githubusercontent.com/force11/website/master/images/support/fsci-subpost.png" alt="default" width="80%">
+</figure>
+</p>
+
 ## Content types
 
 ### Info Pages
