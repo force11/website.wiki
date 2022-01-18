@@ -1,3 +1,7 @@
+## Registration page
+
+Needs to have overall page edited via Buddy Builder -  see /wp-admin/admin.php?page=buddy-builder-settings
+
 ## Loop template configuration
 
 Example: [elementor-template id="120258"] 	
