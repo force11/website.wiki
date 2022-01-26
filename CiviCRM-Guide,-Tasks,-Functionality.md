@@ -4,6 +4,14 @@
 
 * Mobile app - https://civimobile.org/
 
+## Staging copies
+
+Edit
+
+public_html > wp-content > uploads > civicrm > civicrm.settings.php
+
+lines 79-82; 182-184; 235
+
 ### Data structure
 
 WordPress
