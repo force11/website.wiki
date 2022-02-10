@@ -15,6 +15,9 @@ This is an example DRAFT workflow. It will enable us to have a deinative list, w
 
 Here is a test example, you can do what you like on this dev site.
 
+Off-web credentials needed:
+
+https://staging34.force11.org/info/community-outcomes/
 
 
 
