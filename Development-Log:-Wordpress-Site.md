@@ -18,6 +18,7 @@ Planned updates:
 
 * Plugin PRO update: Wordfence updated to PRO to allow for instant Wordfence threat fixes, and to allow country are targetted IP Blocking. - SW
 * New plugin added: MathRank SEO - better SEO, 404 handeling - SW
+* New plugin added: Google Site Kit - to add GA tracking code - SW
 * Plugin removed: WP Control - SW
 * Plugin removed: The SEO Framework - SW
 * Plugin removed: Buddy Blog - SW
