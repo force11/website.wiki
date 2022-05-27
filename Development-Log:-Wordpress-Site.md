@@ -2,6 +2,12 @@
 
 Record changes to the Wordpress environment and things effecting it. Please also estimate time taken and initial jobs.
 
+## 2022
+
+### 27 May
+
+* Redirect fixed - https://force11.org/group/research-data-publishing-ethics/ to https://force11.org/groups/research-data-publishing-ethics/
+
 ### 4 March
 
 Timesheet: 1 hrs
@@ -24,6 +30,8 @@ Planned updates:
 * Plugin removed: Buddy Blog - SW
 * Plugin removed: BP Groups Extra - SW
 * Plugin removed: Sched - SW
+
+## 2021
 
 ### 22 Nov
 * Buddy Press Activity Streams turned off (all: site, group, user) - SW
