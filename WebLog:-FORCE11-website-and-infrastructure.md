@@ -1,12 +1,14 @@
-> This development log is exclusively for Wordpress development so that a developer can carry out troubleshooting, refactoring, etc. Please keep other development logs in other documents, e.g., archiving, backup, etc
+> The log is intended to help FORCE11 volunteers get information on past tasks carried out on the site, and to help coordinate resource allocation in regards to the amoount of time needed to maintain site and skills needed.
 
-Record changes to the Wordpress environment and things effecting it. Please also estimate time taken and initial jobs.
+Please add estimate oftime taken and add your name initial to tasks
+
+# Task log
 
 ## 2022
 
 ### 27 May
 
-* Redirect fixed - https://force11.org/group/research-data-publishing-ethics/ to https://force11.org/groups/research-data-publishing-ethics/
+* Redirect fixed - https://force11.org/group/research-data-publishing-ethics/ to https://force11.org/groups/research-data-publishing-ethics/ - SW
 
 ### 4 March
 
