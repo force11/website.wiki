@@ -1,4 +1,4 @@
-> The log is intended to help FORCE11 volunteers get information on past tasks carried out on the site, and to help coordinate resource allocation in regards to the amoount of time needed to maintain site and skills needed.
+> The log is intended to help FORCE11 volunteers get information on past tasks carried out on the site, and to help coordinate resource allocation in regards to the amoount of time needed and skills required to maintain the site.
 
 Please add estimate oftime taken and add your name initial to tasks
 
