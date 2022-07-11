@@ -62,6 +62,7 @@ Edit as page!
 
 ## Blogpost: An Invitation to be Actively Involved in FORCE11
 
+https://staging2.force11.org/wp-admin/post.php?post=149566&action=edit
 
 Edit as page!
 
