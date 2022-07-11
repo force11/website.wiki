@@ -9,7 +9,22 @@ You can select either option at the top left of the page you want to edit - you 
 
 We also use forms as WPForms Plugin. Forms are edited as their own enities and then embedded in content as shortcodes or as a Gutenburg Block.
 
-Screenshots
+## Screenshots
+
+Choose Edit page or Edit with Elementor.
+![](https://github.com/force11/website/blob/104415bf48706b1bde396a5e800fdf5d89662018/images/support/how-to/edit%20elementor%202.png)
+
+Edit with page.
+![](https://github.com/force11/website/blob/104415bf48706b1bde396a5e800fdf5d89662018/images/support/how-to/page.png)
+
+Edit with Elementor.
+https://github.com/force11/website/blob/104415bf48706b1bde396a5e800fdf5d89662018/images/support/how-to/elementor.png
+
+Edit a form.
+https://github.com/force11/website/blob/104415bf48706b1bde396a5e800fdf5d89662018/images/support/how-to/form%20edit.png
+
+Form entries and download.
+https://github.com/force11/website/blob/104415bf48706b1bde396a5e800fdf5d89662018/images/support/how-to/form%20entries.png
 
 ## FORCE11 committees 
 
