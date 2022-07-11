@@ -5,7 +5,11 @@ Staging site: https://staging2.force11.org/ you need to request credentials to a
 1. Edit with elementor! - this is an editor that allows for advanced design and functionality editing
 1. Edit as page! - this is standard content editing from Wordpress which uses the Gutenburg editor. The Gutenburg editor is one that divides content into Blocks (descrete units of content) which go up from a simple paragraph to complex entities like user lists, advanced tables, etc.
 
+You can select either option at the top left of the page you want to edit - you only need to use the first item in each edit type.
+
 We also use forms as WPForms Plugin. Forms are edited as their own enities and then embedded in content as shortcodes or as a Gutenburg Block.
+
+Screenshots
 
 ## FORCE11 committees 
 
