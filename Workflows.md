@@ -1,6 +1,6 @@
 ## Work programme
 
-* Implement workflows for priority content: blogs, posts, conference, FSCI
+* Implement workflows for priority content: blogs, posts, conference, FSCI (aug 2022)
 * Add template and create library of artwork for members and organizers to use
 * Implement workflows for organisation content: forms, info pages, adding new sections, promotional content, creating campaigns, etc
 * Implement information on branding and CI, logos, palettes, font use, etc
@@ -26,5 +26,15 @@ Publish Press is a suite of Wordpress tools for editorial managaement: https://p
 * Forms: creation, entries
 * Update 'people at FORCE11' page
 * Adding a whole new site section: Example 'Committees': menu items, landing pages, content pages, taxonomies, permissions
+
+## Blogs and posts workflow
+
+Based on: https://publishpress.com/knowledge-base/editorial-workflow-contributors-authors-editors/
+Issues: https://github.com/force11/website/issues/207
+
+### Documentation
+
+
+
 
 
